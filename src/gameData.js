@@ -228,7 +228,7 @@ const chapters = [
             meters: { community: +10, federal: -4, partisan: +8 } },
           { label: 'B', text: `A humble appeal to mercy.`,
             consequence: `It "humbly sheweth" — the very words the real petition opens with — and Congress erupts anyway. Deference buys nothing: the House votes 85 to 1 to condemn its call for emancipation, and the rest dies in committee.`,
-            meters: { community: -2, federal: +2 } },
+            meters: { community: -2, federal: +2, partisan: +6 } },
         ],
       },
     ],
