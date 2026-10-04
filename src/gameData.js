@@ -49,7 +49,7 @@ const verdicts = [
     title: 'The Merchant Prince',
     subtitle: 'Economic Stability',
     color: '#C69A3E',
-    description: `You mastered the system on its own terms and became the wealthiest Black man in America — proof the republic's ceiling could be broken. But power kept quiet mostly protects itself, and some asked what all that money was for.`,
+    description: `You mastered the system on its own terms and became perhaps the wealthiest Black man in America — proof the republic's ceiling could be broken. But power kept quiet mostly protects itself, and some asked what all that money was for.`,
   },
   {
     key: 'federal',
@@ -140,9 +140,9 @@ const chapters = [
     role: 'James Forten, 32 — foreman; Robert Bridges is retiring',
     years: '1798',
     quote: `"To live in ease and plenty by the toil of those whom violence and cruelty have put in our power, is neither consistent with Christianity nor common justice."`,
-    quoteSource: 'Anthony Benezet, A Caution and Warning to Great Britain and Her Colonies, 1766',
+    quoteSource: 'Anthony Benezet, Quaker abolitionist (attributed)',
     context: [
-      `Bridges offers to sell you the loft. A Black man owning one of Philadelphia's busiest sailmaking operations is unheard of. You'd borrow against your future, lean on the credit of white merchants like Thomas Willing, and stake everything.`,
+      `Bridges offers to sell you the loft. A Black man owning a busy Philadelphia sail loft is almost unheard of. You'd borrow against your future, lean on the credit of white merchants like Thomas Willing, and stake everything.`,
       `The Quasi-War with France has the harbor jittery and shipping volatile. And every sail you cut ties your fortune to captains — some of whom traffic in human cargo.`,
     ],
     decisions: [
@@ -161,7 +161,7 @@ const chapters = [
       },
       {
         year: '1798',
-        situation: `A slave-ship captain wants a full set of sails — your largest order yet. His trade is legal. His cargo is people.`,
+        situation: `A slave-ship captain wants a full set of sails — your largest order yet. His papers say "general cargo." Outfitting a slaver in this port is against the law — and the law is rarely enforced. His cargo is people.`,
         question: `Can you build power inside a system without being stained by it — and if the money frees people, does the stain matter?`,
         options: [
           { label: 'A', text: `Refuse.`,
@@ -201,7 +201,7 @@ const chapters = [
     quote: `"No person held to service or labour in one state, under the laws thereof, escaping into another, shall … be discharged from such service or labour."`,
     quoteSource: 'U.S. Constitution, Article IV, Section 2 (the Fugitive Slave Clause), 1787',
     context: [
-      `Absalom Jones is drafting a petition to Congress against the 1793 Fugitive Slave Act and the slave trade, signed by free Black Philadelphians — perhaps the first Black petition Congress will ever debate.`,
+      `Absalom Jones is drafting a petition to Congress against the 1793 Fugitive Slave Act and the slave trade, signed by free Black Philadelphians — one of the first Black petitions Congress will ever debate.`,
       `Some warn it will enrage the Southern bloc and endanger every free Black person in the city. And Congress is about to leave for Washington. This is the last chance to be heard in your own town.`,
     ],
     decisions: [
@@ -211,7 +211,7 @@ const chapters = [
         question: `When you're denied the rights of a citizen, is claiming them anyway an act of citizenship — or a provocation that sets your people back?`,
         options: [
           { label: 'A', text: `Sign openly and help organize.`,
-            consequence: `The wealthiest Black man in America behind the document gives it weight — and paints a target on your loft.`,
+            consequence: `A Black master sailmaker's name behind the document gives it weight — and paints a target on your loft.`,
             meters: { community: +14, economic: -6, partisan: +5 } },
           { label: 'B', text: `Fund it, organize quietly, keep your name off.`,
             consequence: `It still moves; you're protected. But leadership seen is leadership that counts, and yours stays half-hidden.`,
@@ -224,16 +224,16 @@ const chapters = [
         question: `Is the first time you are refused still worth the asking — because it is written down, and cannot be unwritten?`,
         options: [
           { label: 'A', text: `A demand — rights owed to men who bled for this country.`,
-            consequence: `Dignified and dangerous. Southern congressmen erupt; some question whether free Black people may petition at all. Voted down roughly 85 to 1 — but it is on the record, the first time.`,
+            consequence: `Dignified and dangerous. Southern congressmen erupt. The House votes 85 to 1 to condemn its call for emancipation, and the rest dies in committee — but it is on the record.`,
             meters: { community: +10, federal: -4, partisan: +8 } },
           { label: 'B', text: `A humble appeal to mercy.`,
-            consequence: `Easier to dismiss. It dies quietly, and the deference costs you something you can't name.`,
+            consequence: `It "humbly sheweth" — the very words the real petition opens with — and Congress erupts anyway. Deference buys nothing: the House votes 85 to 1 to condemn its call for emancipation, and the rest dies in committee.`,
             meters: { community: -2, federal: +2 } },
         ],
       },
     ],
     hingeQuestion: {
-      question: `In 1800, Congress voted overwhelmingly to reject a petition from free Black Philadelphians against the slave trade and the Fugitive Slave Act. This response BEST demonstrates —`,
+      question: `In 1800, the House of Representatives voted 85 to 1 that a petition from free Black Philadelphians against the slave trade and the Fugitive Slave Act deserved "no encouragement or countenance" where it asked for emancipation. This response BEST demonstrates —`,
       options: [
         `that Congress had no constitutional authority over the slave trade`,
         `the limits placed on free Black Americans' political voice even when they exercised the right to petition`,
@@ -241,7 +241,7 @@ const chapters = [
         `that most members of Congress supported the immediate abolition of slavery`,
       ],
       correctIndex: 1,
-      explanation: `The right to petition Congress belongs to the people, yet when free Black Philadelphians used it, the House voted roughly 85 to 1 to reject their petition, and some Southern members questioned whether Black petitioners had any standing at all. Exercising a constitutional right did not translate into political power for people the founding had excluded. The document mattered anyway: it entered the record as an early, documented Black claim to citizenship — evidence students can use to argue how narrow that citizenship remained.`,
+      explanation: `The right to petition Congress belongs to the people, yet when free Black Philadelphians used it, the House voted 85 to 1 that its call for emancipation deserved "no encouragement or countenance," and sent the rest to a committee, where it died. Exercising a constitutional right did not translate into political power for people the founding had excluded. The document mattered anyway: it entered the record as an early, documented Black claim to citizenship — evidence students can use to argue how narrow that citizenship remained.`,
       regentsSkill: 'Argumentation & Evidence',
     },
   },
@@ -277,7 +277,7 @@ const chapters = [
       {
         year: '1800–1801',
         situation: `Federal shipping contracts run through the new administration's networks.`,
-        question: `Can a republic survive its first transfer of power — and survive as what, and for whom?`,
+        question: `Federal contracts could feed your causes. Does taking the government's money make you a partner in the system that shuts you out?`,
         options: [
           { label: 'A', text: `Pursue them.`,
             consequence: `Money is money, and the loft feeds your causes. Business grows; you've made a kind of peace with the men in power.`,
@@ -308,13 +308,13 @@ const chapters = [
   {
     id: 5, title: 'Letters from a Man of Colour', accentColor: ACCENT,
     roleId: 'forten', subtitle: 'Philadelphia · 1813',
-    role: 'James Forten, 46 — wealthiest Black man in America',
+    role: 'James Forten, 46 — one of the wealthiest Black men in America',
     years: '1813',
     quote: `"We hold this truth to be self-evident, that God created all men equal."`,
     quoteSource: 'James Forten, Letters from a Man of Colour, 1813',
     context: [
       `The Pennsylvania legislature debates a bill requiring every free Black person entering the state to register with authorities — a step toward treating free Black residents as suspects, not citizens.`,
-      `You have the money, the standing, and the pen to answer it. But a public attack on a bill before the legislature invites retaliation, so you write as "A Man of Colour" — a veil everyone can see through.`,
+      `You have the money, the standing, and the pen to answer it. But a public attack on a bill before the legislature invites retaliation, so you write as "A Man of Colour" — a veil that may not hold.`,
     ],
     decisions: [
       {
@@ -323,7 +323,7 @@ const chapters = [
         question: `Does a leader's power come from being heard, or from being safe enough to keep leading?`,
         options: [
           { label: 'A', text: `Publish.`,
-            consequence: `Put the argument in every reader's hands. Everyone knows "A Man of Colour" is Forten. Admired widely, marked permanently.`,
+            consequence: `Put the argument in every reader's hands. Some will guess "A Man of Colour" is Forten. Admired widely, marked permanently.`,
             meters: { community: +12, partisan: +4, economic: -4 } },
           { label: 'B', text: `Lobby quietly through white allies.`,
             consequence: `Effective, invisible; your head — and business — stay down.`,
@@ -366,7 +366,7 @@ const chapters = [
     roleId: 'forten', subtitle: 'Philadelphia · 1814–1815',
     role: 'James Forten, 48 — community pillar',
     years: '1814–1815',
-    quote: `"We are natives of this country; we ask only to be treated as well as foreigners."`,
+    quote: `"Many of our fathers, many of ourselves, have fought and bled for the Independence of our country."`,
     quoteSource: 'James Forten, Letters from a Man of Colour, 1813',
     context: [
       `War with Britain. In September 1814 a British fleet threatens the coast and Philadelphia braces for attack. The committee of defense needs labor to throw up fortifications at Gray's Ferry on the Schuylkill.`,
@@ -395,7 +395,7 @@ const chapters = [
         question: `How many times must a people prove their loyalty before a country owes them anything back?`,
         options: [
           { label: 'A', text: `Press the claim now.`,
-            consequence: `"We defended you, now recognize us" — while the memory is fresh. The papers note the "presumption." A few doors open; more close.`,
+            consequence: `"We defended you, now recognize us" — while the memory is fresh. Some in the city call it presumption. A few doors open; more close.`,
             meters: { community: +8, partisan: +6, federal: -2 } },
           { label: 'B', text: `Bank the goodwill; spend it quietly on specific gains.`,
             consequence: `Patient, unglamorous, effective in small ways.`,
@@ -423,13 +423,13 @@ const chapters = [
   {
     id: 7, title: 'Stay or Sail', accentColor: ACCENT,
     roleId: 'forten', subtitle: 'Mother Bethel Church, Philadelphia · 1817–1820',
-    role: 'James Forten, 51–54 — elder statesman',
+    role: 'James Forten, 50–54 — elder statesman',
     years: '1817–1820',
-    quote: `"We will never separate ourselves voluntarily from the slave population of this country; they are our brethren by the ties of consanguinity, of suffering, and of wrong."`,
+    quote: `"Resolved, That we never will separate ourselves voluntarily from the slave population in this country; they are our brethren by the ties of consanguinity, of suffering, and of wrongs…"`,
     quoteSource: 'Resolutions of the People of Colour, Mother Bethel Church, Philadelphia, January 1817 (James Forten, chairman)',
     context: [
-      `Two doors open at once. The new American Colonization Society proposes to send free Black Americans "back" to Africa — and you once saw a sliver of promise in emigration through Paul Cuffee. But now slaveholders are pushing it hard, and you smell what it is: a plan to remove the free Black people whose very existence unsettles slavery.`,
-      `In January 1817, three thousand free Black Philadelphians pack Mother Bethel Church to decide their answer. Meanwhile, in Washington, the Missouri Compromise draws a line across the map fixing where slavery may spread for a generation.`,
+      `Two doors open at once. The new American Colonization Society proposes to send free Black Americans "back" to Africa — and you once saw a sliver of promise in emigration through Paul Cuffee, and part of you still does. But slaveholders are pushing it hard, and the people in the pews smell what it is: a plan to remove the free Black people whose very existence unsettles slavery.`,
+      `In January 1817, three thousand free Black Philadelphians pack Mother Bethel Church to decide their answer. Three years later, in Washington, the Missouri Compromise will draw a line across the map fixing where slavery may spread for a generation.`,
       `The republic offers you the exit at the very moment it entrenches the thing you'd be fleeing.`,
     ],
     decisions: [
@@ -442,7 +442,7 @@ const chapters = [
             consequence: `This is our country — bought with our labor and our blood — and we will not be shipped from it. The hall roars agreement. You've bound the community to a future here, however hard. The 1787 promise, claimed at last, out loud.`,
             meters: { community: +16, federal: +2, partisan: +4 } },
           { label: 'B', text: `Argue realism.`,
-            consequence: `For some, dignity elsewhere may beat contempt here — keep the door open. Honest about America's cruelty; it splinters the room and hands colonizers a Black leader who agrees.`,
+            consequence: `For some, dignity elsewhere may beat contempt here — keep the door open. It is what you privately believe. The room answers with silence: not one voice for Africa. Honest about America's cruelty, and it hands colonizers a Black leader who agrees.`,
             meters: { community: -8, partisan: +2 } },
           { label: 'C', text: `Stay neutral; let the people decide.`,
             consequence: `Principled restraint — or a failure to lead when leadership was the whole point?`,
@@ -489,7 +489,7 @@ export const game = {
     saveKey: 'early_republic_save_v1',
     subdomain: 'early-republic-game.flashpointhistory.com',
     standardsLine: '11.2 · The Early Republic',
-    deck: `Seven chapters, one life. James Forten — free-born sailmaker, Revolutionary War veteran, and the wealthiest Black man in America — living in the gap between a republic's founding promises and the people those promises actually claimed.`,
+    deck: `Seven chapters, one life. James Forten — free-born sailmaker, Revolutionary War veteran, and perhaps the wealthiest Black man in America — living in the gap between a republic's founding promises and the people those promises actually claimed.`,
     tagline: `Can a republic survive its first transfer of power — and survive as what, and for whom?`,
     roles: ['James Forten'],
     // Verdict = highest gauge at game end; tie → first verdict listed (brief §5).
